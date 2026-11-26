@@ -3,6 +3,8 @@
 Programa simples (Qt 6 / C++) que converte o banco SQLite do QEstoqueLoja (`estoque.db`)
 para PostgreSQL. funciona no Windows e no Linux sem depender do pgloader.
 
+> Está em beta, use com cuidado e atenção.
+
 ## O que ele faz
 
 1. (Opcional) Conecta como administrador (`postgres`) e cria o usuário e a database,
